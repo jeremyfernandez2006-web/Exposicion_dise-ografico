@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diseño Gráfico</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+background:#070b18;
+color:white;
+line-height:1.7;
+}
+body:before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 10% 10%,rgba(236,72,153,.25),transparent 30%),
+radial-gradient(circle at 90% 20%,rgba(56,189,248,.25),transparent 30%),
+linear-gradient(135deg,#020617,#111827,#0f172a);
+z-index:-1;
+}
+.contenedor{
+width:92%;
+max-width:1200px;
+margin:30px auto;
+background:rgba(15,23,42,.94);
+border:1px solid rgba(255,255,255,.15);
+border-radius:28px;
+overflow:hidden;
+box-shadow:0 30px 80px rgba(0,0,0,.55);
+}
+header{
+padding:70px 50px;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+}
+.etiqueta{
+display:inline-block;
+background:linear-gradient(90deg,#ec4899,#38bdf8);
+padding:9px 18px;
+border-radius:30px;
+font-weight:bold;
+margin-bottom:20px;
+}
+h1{
+font-size:70px;
+line-height:1;
+margin-bottom:20px;
+}
+header p{
+font-size:21px;
+max-width:820px;
+color:#e5e7eb;
+}
+nav{
+background:#020617;
+padding:15px;
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+position:sticky;
+top:0;
+z-index:10;
+}
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+padding:10px 16px;
+border-radius:30px;
+background:rgba(255,255,255,.08);
+}
+nav a:hover{
+background:linear-gradient(90deg,#ec4899,#38bdf8);
+}
+section{
+padding:50px;
+}
+.titulo{
+font-size:35px;
+margin-bottom:20px;
+border-left:7px solid #38bdf8;
+padding-left:15px;
+}
+.texto{
+font-size:18px;
+color:#dbeafe;
+margin-bottom:15px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:22px;
+margin-top:25px;
+}
+.card{
+background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.04));
+border:1px solid rgba(255,255,255,.14);
+border-radius:22px;
+padding:24px;
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-6px);
+border-color:#38bdf8;
+box-shadow:0 15px 35px rgba(56,189,248,.20);
+}
+.icono{
+width:58px;
+height:58px;
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+background:linear-gradient(135deg,#ec4899,#38bdf8);
+margin-bottom:15px;
+}
+.card h3{
+font-size:23px;
+margin-bottom:10px;
+}
+.card p,.card li{
+color:#cbd5e1;
+font-size:16px;
+}
+ul{
+padding-left:20px;
+margin-top:10px;
+}
+.color{
+background:linear-gradient(135deg,rgba(236,72,153,.13),rgba(56,189,248,.13)),#0f172a;
+}
+.oscuro{
+background:#020617;
+}
+.programa{
+border-left:5px solid #ec4899;
+}
+.programa:nth-child(even){
+border-left-color:#38bdf8;
+}
+.tabla{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+border-radius:18px;
+overflow:hidden;
+}
+.tabla th,.tabla td{
+padding:15px;
+border:1px solid rgba(255,255,255,.13);
+text-align:left;
+}
+.tabla th{
+background:linear-gradient(90deg,#ec4899,#38bdf8);
+}
+.tabla td{
+background:rgba(255,255,255,.05);
+color:#dbeafe;
+}
+footer{
+background:#020617;
+padding:30px;
+text-align:center;
+color:#94a3b8;
+}
+@media(max-width:800px){
+h1{font-size:45px}
+header,section{padding:32px 22px}
+nav{position:static}
+}
+</style>
+</head>
+
+<body>
+<div class="contenedor">
+
+<header id="inicio">
+<span class="etiqueta">Exposición de la materia</span>
+<h1>Diseño Gráfico</h1>
+<p>
+El diseño gráfico es una materia creativa donde se aprende a crear, organizar y combinar imágenes, textos, colores y formas para comunicar ideas de manera visual, clara, atractiva y profesional.
+</p>
+</header>
+
+<nav>
+<a href="#concepto">Concepto</a>
+<a href="#objetivo">Objetivo</a>
+<a href="#elementos">Elementos</a>
+<a href="#herramientas">Herramientas</a>
+<a href="#programas">Programas</a>
+<a href="#importancia">Importancia</a>
+</nav>
+
+<section id="concepto">
+<h2 class="titulo">¿Qué es el Diseño Gráfico?</h2>
+<p class="texto">
+El diseño gráfico es una disciplina visual que ayuda a transmitir mensajes usando imágenes, letras, colores, formas, ilustraciones y composición. No se trata solo de decorar, sino de comunicar una idea de forma ordenada y fácil de entender.
+</p>
+<p class="texto">
+En la clase de Diseño Gráfico se desarrollan habilidades para elaborar logotipos, afiches, publicaciones, ilustraciones, anuncios, presentaciones y contenido digital utilizando programas de diseño.
+</p>
+<p class="texto">
+Esta materia combina creatividad, comunicación, tecnología y organización visual. Por eso es muy útil en publicidad, redes sociales, páginas web, proyectos escolares, marcas y presentaciones.
+</p>
+</section>
+
+<section id="objetivo" class="color">
+<h2 class="titulo">Objetivo principal</h2>
+<p class="texto">
+El objetivo principal del diseño gráfico es transmitir mensajes de forma clara, atractiva y profesional. Un buen diseño ayuda a que la información sea más fácil de comprender y que llame la atención del público.
+</p>
+
+<div class="grid">
+<div class="card">
+<div class="icono">💡</div>
+<h3>Comunicar ideas</h3>
+<p>Convierte información en mensajes visuales claros y fáciles de entender.</p>
+</div>
+
+<div class="card">
+<div class="icono">🎯</div>
+<h3>Atraer atención</h3>
+<p>Usa colores, imágenes y formas para captar el interés de las personas.</p>
+</div>
+
+<div class="card">
+<div class="icono">🏷️</div>
+<h3>Crear identidad</h3>
+<p>Ayuda a crear logotipos, marcas, colores y estilos visuales reconocibles.</p>
+</div>
+
+<div class="card">
+<div class="icono">📢</div>
+<h3>Promocionar</h3>
+<p>Sirve para anuncios, afiches, campañas, redes sociales y publicidad.</p>
+</div>
+</div>
+</section>
+
+<section id="elementos">
+<h2 class="titulo">Elementos básicos del Diseño Gráfico</h2>
+<p class="texto">
+Para crear un diseño profesional se combinan varios elementos visuales. Cada uno cumple una función importante dentro de la composición.
+</p>
+
+<div class="grid">
+<div class="card">
+<div class="icono">🔤</div>
+<h3>Texto y tipografía</h3>
+<p>La tipografía ayuda a que el mensaje se lea correctamente y tenga personalidad visual.</p>
+</div>
+
+<div class="card">
+<div class="icono">🌈</div>
+<h3>Colores</h3>
+<p>Los colores transmiten emociones, ordenan la información y dan identidad al diseño.</p>
+</div>
+
+<div class="card">
+<div class="icono">⬛</div>
+<h3>Formas y figuras</h3>
+<p>Sirven para separar secciones, decorar, resaltar información y crear equilibrio.</p>
+</div>
+
+<div class="card">
+<div class="icono">🖼️</div>
+<h3>Imágenes</h3>
+<p>Las fotografías e ilustraciones ayudan a explicar ideas de manera visual.</p>
+</div>
+
+<div class="card">
+<div class="icono">📐</div>
+<h3>Composición</h3>
+<p>Es la forma en que se ordenan textos, imágenes y elementos dentro del diseño.</p>
+</div>
+
+<div class="card">
+<div class="icono">🧩</div>
+<h3>Capas</h3>
+<p>Permiten separar objetos, imágenes y textos para editarlos con más control.</p>
+</div>
+</div>
+</section>
+
+<section id="herramientas" class="oscuro">
+<h2 class="titulo">Herramientas utilizadas en la clase</h2>
+<p class="texto">
+En la clase de Diseño Gráfico se utilizan herramientas digitales y físicas para crear diseños visuales, editar imágenes y desarrollar proyectos creativos.
+</p>
+
+<div class="grid">
+<div class="card">
+<h3>Herramientas básicas</h3>
+<ul>
+<li>Texto y tipografía.</li>
+<li>Colores y paletas de color.</li>
+<li>Formas y figuras.</li>
+<li>Capas.</li>
+<li>Pinceles y herramientas de dibujo.</li>
+<li>Herramientas de recorte y edición.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>¿Para qué sirven?</h3>
+<p>
+Estas herramientas permiten mejorar la presentación, organizar la información, crear diseños más limpios y desarrollar la creatividad en trabajos escolares y profesionales.
+</p>
+</div>
+
+<div class="card">
+<h3>Diseño vectorial</h3>
+<p>
+Permite crear dibujos precisos que no pierden calidad al cambiar el tamaño, ideal para logotipos, rótulos e ilustraciones.
+</p>
+</div>
+</div>
+</section>
+
+<section id="programas">
+<h2 class="titulo">Aplicaciones más utilizadas en Diseño Gráfico</h2>
+<p class="texto">
+Los programas de diseño permiten crear proyectos digitales con apariencia profesional. Cada aplicación tiene funciones diferentes según el tipo de trabajo.
+</p>
+
+<div class="grid">
+
+<div class="card programa">
+<h3>Adobe Photoshop</h3>
+<p>
+Es uno de los programas más usados para edición y retoque de imágenes digitales. Se utiliza para modificar fotografías, crear efectos visuales y diseñar contenido gráfico profesional.
+</p>
+<ul>
+<li>Retoque y edición de fotos.</li>
+<li>Eliminación de fondos.</li>
+<li>Creación de efectos y montajes.</li>
+<li>Uso de capas y filtros avanzados.</li>
+</ul>
+</div>
+
+<div class="card programa">
+<h3>Adobe Illustrator</h3>
+<p>
+Aplicación especializada en diseño vectorial. Se usa para crear logotipos, ilustraciones, íconos, tipografías e imágenes escalables sin perder calidad.
+</p>
+<ul>
+<li>Creación de logotipos profesionales.</li>
+<li>Dibujo con herramientas vectoriales.</li>
+<li>Diseño para impresión y publicidad.</li>
+<li>Creación de íconos y gráficos.</li>
+</ul>
+</div>
+
+<div class="card programa">
+<h3>CorelDRAW</h3>
+<p>
+Es una aplicación de diseño gráfico vectorial utilizada para crear logotipos, banners, tarjetas, rótulos, ilustraciones y material publicitario.
+</p>
+<ul>
+<li>Diseño de publicidad.</li>
+<li>Creación de ilustraciones vectoriales.</li>
+<li>Edición de texto y tipografías.</li>
+<li>Diseño para impresión y corte de vinil.</li>
+</ul>
+</div>
+
+<div class="card programa">
+<h3>Canva</h3>
+<p>
+Plataforma de diseño gráfico en línea fácil de usar, ideal para principiantes y estudiantes. Sirve para crear presentaciones, publicaciones, invitaciones, afiches y videos.
+</p>
+<ul>
+<li>Plantillas prediseñadas.</li>
+<li>Edición sencilla de imágenes y texto.</li>
+<li>Diseño para redes sociales.</li>
+<li>Trabajo colaborativo en línea.</li>
+</ul>
+</div>
+
+<div class="card programa">
+<h3>Figma</h3>
+<p>
+Aplicación popular para diseño de páginas web y aplicaciones móviles. Permite crear interfaces modernas, prototipos y trabajar en equipo.
+</p>
+<ul>
+<li>Diseño de páginas web.</li>
+<li>Diseño de aplicaciones móviles.</li>
+<li>Prototipos interactivos.</li>
+<li>Colaboración en tiempo real.</li>
+</ul>
+</div>
+
+<div class="card programa">
+<h3>Adobe InDesign</h3>
+<p>
+Se utiliza para revistas, folletos, libros, catálogos y documentos publicitarios. Es útil cuando el proyecto tiene muchas páginas.
+</p>
+<ul>
+<li>Diseño editorial.</li>
+<li>Folletos y revistas.</li>
+<li>Organización de textos e imágenes.</li>
+<li>Material impreso profesional.</li>
+</ul>
+</div>
+
+<div class="card programa">
+<h3>Adobe Premiere Pro</h3>
+<p>
+Se utiliza cuando el diseño gráfico incluye contenido audiovisual, como videos, transiciones, textos animados y presentaciones.
+</p>
+<ul>
+<li>Edición de video.</li>
+<li>Contenido para redes sociales.</li>
+<li>Presentaciones audiovisuales.</li>
+</ul>
+</div>
+
+<div class="card programa">
+<h3>Procreate</h3>
+<p>
+Es una aplicación muy popular para dibujo digital e ilustración artística. Permite crear bocetos, personajes, fondos y pinturas digitales.
+</p>
+<ul>
+<li>Dibujo digital.</li>
+<li>Ilustración artística.</li>
+<li>Bocetos y pintura digital.</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section class="color">
+<h2 class="titulo">Proceso para crear un diseño</h2>
+<div class="grid">
+<div class="card">
+<h3>1. Analizar el mensaje</h3>
+<p>Primero se define qué se quiere comunicar y a qué público va dirigido.</p>
+</div>
+<div class="card">
+<h3>2. Buscar inspiración</h3>
+<p>Se observan referencias, colores, estilos e imágenes relacionadas con el tema.</p>
+</div>
+<div class="card">
+<h3>3. Crear bocetos</h3>
+<p>Se hacen ideas rápidas para ordenar textos, imágenes, formas y composición.</p>
+</div>
+<div class="card">
+<h3>4. Diseñar digitalmente</h3>
+<p>Se usa un programa de diseño para construir el proyecto con herramientas profesionales.</p>
+</div>
+<div class="card">
+<h3>5. Revisar detalles</h3>
+<p>Se corrigen colores, tamaños, ortografía, alineación y calidad de imágenes.</p>
+</div>
+<div class="card">
+<h3>6. Presentar el trabajo</h3>
+<p>Finalmente se exporta el diseño para impresión, exposición, redes sociales o página web.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="titulo">Comparación rápida de programas</h2>
+<table class="tabla">
+<tr>
+<th>Programa</th>
+<th>Uso principal</th>
+<th>Ejemplo de proyecto</th>
+</tr>
+<tr>
+<td>Photoshop</td>
+<td>Edición y retoque de imágenes</td>
+<td>Montajes, banners y publicaciones</td>
+</tr>
+<tr>
+<td>Illustrator</td>
+<td>Diseño vectorial</td>
+<td>Logotipos, íconos e ilustraciones</td>
+</tr>
+<tr>
+<td>CorelDRAW</td>
+<td>Publicidad e impresión</td>
+<td>Rótulos, tarjetas y vinil</td>
+</tr>
+<tr>
+<td>Canva</td>
+<td>Diseños rápidos</td>
+<td>Afiches, invitaciones y presentaciones</td>
+</tr>
+<tr>
+<td>Figma</td>
+<td>Diseño de interfaces</td>
+<td>Páginas web y aplicaciones móviles</td>
+</tr>
+</table>
+</section>
+
+<section id="importancia" class="oscuro">
+<h2 class="titulo">Importancia del Diseño Gráfico</h2>
+<p class="texto">
+El diseño gráfico es importante porque permite desarrollar la creatividad, mejorar la comunicación visual y crear diseños profesionales para publicidad, redes sociales, páginas web, proyectos escolares, presentaciones y contenido digital.
+</p>
+
+<div class="grid">
+<div class="card">
+<div class="icono">🚀</div>
+<h3>Mejora la presentación</h3>
+<p>Hace que la información se vea más ordenada, moderna y profesional.</p>
+</div>
+
+<div class="card">
+<div class="icono">🧠</div>
+<h3>Desarrolla creatividad</h3>
+<p>Ayuda a imaginar nuevas ideas y convertirlas en proyectos visuales atractivos.</p>
+</div>
+
+<div class="card">
+<div class="icono">🌐</div>
+<h3>Sirve en el mundo digital</h3>
+<p>Es útil para redes sociales, páginas web, anuncios, videos y presentaciones digitales.</p>
+</div>
+
+<div class="card">
+<div class="icono">🏆</div>
+<h3>Da calidad profesional</h3>
+<p>Permite que un trabajo escolar, una marca o una publicidad se vea más seria y confiable.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p><strong>Diseño Gráfico</strong> | Página HTML en una sola hoja para exposición escolar</p>
+<p>Guarda este archivo como <strong>index.html</strong> y ábrelo en tu navegador.</p>
+</footer>
+
+</div>
+</body>
+</html>
